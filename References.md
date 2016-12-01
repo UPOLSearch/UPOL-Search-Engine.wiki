@@ -8,4 +8,4 @@
 * http://blog.mischel.com/2008/05/05/struggling-with-the-robots-exclusion-standard/
 
 ## Literature
-* http://ilpubs.stanford.edu:8090/347/1/1998-51.pdf
+* [http://ilpubs.stanford.edu:8090/347/1/1998-51.pdf](Efficient Crawling Through URL Ordering)
