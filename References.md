@@ -1,6 +1,8 @@
 ## Used technology
 * [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) (parsing HTML)
 * [Requests](http://docs.python-requests.org/en/master/) (HTTP requests)
+* [Celery](http://www.celeryproject.org)
+* [RabbitMQ](http://www.rabbitmq.com)
 
 ## Web
 * http://blog.mischel.com/2011/12/13/writing-a-web-crawler-introduction/ (this guy.. such useful)
