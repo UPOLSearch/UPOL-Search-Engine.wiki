@@ -56,3 +56,14 @@ sudo su postgres
 createdb upol
 createuser upol
 ```
+
+#MongoDB setup
+```
+mongo
+```
+Then enter
+```
+db.createUser( { user: "upol",
+                 pwd: "passwd",
+                 roles: ["readWrite"] })
+```
