@@ -67,3 +67,25 @@ db.createUser( { user: "upol",
                  pwd: "passwd",
                  roles: ["readWrite"] })
 ```
+
+# Apache setup
+```
+cd /var/www/
+sudo mkdir UPOL-Search-Engine
+cd UPOL-Search-Engine/
+sudo nano upol-search-engine.wsgi
+```
+paste
+```
+#!/usr/bin/python
+activate_this = '/home/upol-search-engine/upol-search-engine/bin/activate_this.py'
+with open(activate_this) as file_:
+    exec(file_.read(), dict(__file__=activate_this))
+
+import sys
+import logging
+logging.basicConfig(stream=sys.stderr)
+
+from upol_search_engine.upol_search_engine import app as application
+application.secret_key = 'SECRET_KEY'
+```
