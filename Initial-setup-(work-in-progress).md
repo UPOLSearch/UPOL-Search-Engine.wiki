@@ -57,7 +57,7 @@ createdb upol
 createuser upol
 ```
 
-#MongoDB setup
+# MongoDB setup
 ```
 mongo
 ```
