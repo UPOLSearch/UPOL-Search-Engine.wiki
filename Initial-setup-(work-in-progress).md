@@ -39,3 +39,26 @@ crawl_every_n_days = 4
 
 analytics_id = xxxxxxxxxxxx
 ```
+
+# PostgreSQL setup
+Copy lang dicts
+```
+wget https://raw.githubuse
+rcontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/cs_cz.affix /usr/sh
+are/postgresql/9.6/tsearch_data/
+wget https://raw.githubuse
+rcontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/cs_cz.dict /usr/sh
+are/postgresql/9.6/tsearch_data/
+wget https://raw.githubuse
+rcontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/en_us.dict /usr/sh
+are/postgresql/9.6/tsearch_data/
+wget https://raw.githubuse
+rcontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/en_us.affix /usr/sh
+are/postgresql/9.6/tsearch_data/
+wget https://raw.githubuse
+rcontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/czech.stop /usr/sh
+are/postgresql/9.6/tsearch_data/
+wget https://raw.githubuse
+rcontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/english.stop /usr/sh
+are/postgresql/9.6/tsearch_data/
+```
