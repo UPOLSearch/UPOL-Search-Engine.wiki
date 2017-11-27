@@ -50,3 +50,9 @@ sudo wget https://raw.githubusercontent.com/UPOLSearch/UPOL-Search-Engine/develo
 sudo wget https://raw.githubusercontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/czech.stop /usr/share/postgresql/9.6/tsearch_data/
 sudo wget https://raw.githubusercontent.com/UPOLSearch/UPOL-Search-Engine/development/psql_dicts/english.stop /usr/share/postgresql/9.6/tsearch_data/
 ```
+
+```
+sudo su postgres
+createdb upol
+createuser upol
+```
