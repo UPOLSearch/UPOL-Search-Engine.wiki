@@ -149,3 +149,21 @@ cd /etc/default/
 sudo wget https://raw.githubusercontent.com/UPOLSearch/UP
 OL-Search-Engine/development/celeryd-upol-search-engine
 ```
+
+# PSQL Language setup
+```
+sudo su upol-search-engine
+source venv/bin/activate
+upol_search_engine setup languages
+upol_search_engine setup functions
+```
+
+```
+sudo su postgres
+psql upol
+```
+
+```
+CREATE EXTENSION unaccent;
+DROP TEXT SEARCH CONFIGURATION IF EXISTS public.english;
+```
