@@ -144,6 +144,7 @@ sudo nano upol-search-engine.conf
 cd /etc/init.d/
 sudo wget https://raw.githubusercontent.com/celery/celery/3.1/extra/generic-init.d/celeryd
 sudo mv celeryd celeryd-upol-search-engine
+sudo chmod +x celeryd-upol-search-engine 
 cd /etc/default/
 sudo wget https://raw.githubusercontent.com/UPOLSearch/UP
 OL-Search-Engine/development/celeryd-upol-search-engine
