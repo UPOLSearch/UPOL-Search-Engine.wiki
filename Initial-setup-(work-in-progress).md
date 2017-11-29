@@ -138,3 +138,13 @@ sudo nano upol-search-engine.conf
 
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 ```
+
+# Celery daemon
+```
+cd /etc/init.d/
+sudo wget https://raw.githubusercontent.com/celery/celery/3.1/extra/generic-init.d/celeryd
+sudo mv celeryd celeryd-upol-search-engine
+cd /etc/default/
+sudo wget https://raw.githubusercontent.com/UPOLSearch/UP
+OL-Search-Engine/development/celeryd-upol-search-engine
+```
