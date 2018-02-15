@@ -164,6 +164,7 @@ psql upol
 ```
 
 ```
+ALTER USER upol WITH PASSWORD 'new_password';
 CREATE EXTENSION unaccent;
 DROP TEXT SEARCH CONFIGURATION IF EXISTS english;
 ```
